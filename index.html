@@ -2,85 +2,39 @@
 <html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="logo.png"><title>ForgeStack — Ambiente di sviluppo locale per Windows</title>
 <meta name="description" content="Gestisci Apache, PHP, MariaDB e i tuoi progetti da un solo pannello. Scarica ForgeStack portable per Windows x64 con sette pacchetti offline.">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f8f8f4;color:#191b1d;font:16px/1.55 'Segoe UI',Arial,sans-serif}main,nav,footer{width:min(1160px,90%);margin:auto}header,section,footer{border-bottom:1px solid #d5d6d1}nav,.brand,.btn,footer,.actions{display:flex;align-items:center}nav{height:84px;gap:36px;font-size:15px;font-weight:600}.brand{margin-right:auto;gap:10px;font:bold 24px Arial;letter-spacing:-1.3px}.brand svg{width:37px}a{color:inherit;text-decoration:none}a:hover{color:#c23d04}.btn{display:inline-flex;justify-content:center;gap:12px;background:#1a1c1e;color:white;border-radius:9px;padding:12px 21px;font-weight:600}.btn:hover{background:#383a3c;color:white}.btn svg{width:19px}.hero{display:grid;grid-template-columns:52% 48%;align-items:center;padding:56px 0 64px}.tag,small,.num{font:13px/1.6 Consolas,monospace}.tag,.num{letter-spacing:1px;font-weight:bold;text-transform:uppercase}.tag:before{content:'';display:inline-block;background:#ff6024;width:9px;height:9px;margin-right:10px}h1,h2,h3{font-family:Arial;letter-spacing:-.065em;line-height:1.02;margin:0}h1{font-size:clamp(39px,5.1vw,69px);margin:23px 0}em{font-style:normal;color:#e95016}p,small{color:#53585a}.hero p{font-size:19px;max-width:480px;margin:0 0 31px}.actions{flex-wrap:wrap;gap:20px;font-weight:600}.primary{background:#ff6327;color:#151619;padding:17px 23px}.primary:hover{background:#ff804e;color:black}small{display:block;margin-top:15px}.art{width:100%;background:radial-gradient(#cacbc5 .9px,transparent 1px) center/18px 18px;mask-image:radial-gradient(ellipse,#000 81%,transparent 100%)}section:not(.hero){padding:64px 0}h2{font-size:clamp(36px,4vw,54px);margin-bottom:34px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}article{padding:28px;background:#fff;border:1px solid #deded9;border-radius:14px}.num{color:#bd400a}h3{font-size:24px;letter-spacing:-.04em;margin:28px 0 12px}article p{margin:0}#guida{background:#1b1d20;color:white;padding:44px;border-radius:16px;margin:45px auto}#guida p{color:#ccc}#guida .num{color:#ff8351}#guida .grid{gap:36px}details{border-top:1px solid #ccc;padding:20px 0}summary{cursor:pointer;font-size:19px;font-weight:600}details p{max-width:780px}code{overflow-wrap:anywhere}footer{padding:35px 0}footer a:last-child{text-decoration:underline}
-@media(max-width:850px){.hero,.grid{grid-template-columns:1fr}.hero{padding:48px 0 12px}.art{max-width:500px;margin:auto}nav>a:not(.brand,.btn){display:none}nav{gap:5px;height:70px}.brand{font-size:21px}nav .btn{padding:10px 14px}#guida{padding:28px}.actions{flex-wrap:wrap;gap:17px}.hero p{font-size:17px}h1{font-size:clamp(32px,9vw,70px)}small{font-size:12px}section:not(.hero){padding:40px 0}}
-
-.peek{display:inline-block;margin-top:22px;font-weight:600;border-bottom:2px solid #ff6327}
-.showcase{display:grid;grid-template-columns:30% 1fr;gap:4%;align-items:center}
-.showcase button,dialog button{cursor:pointer;font:inherit;border:0;color:inherit}
-.showcase h2{margin:12px 0 25px}
-.screen{background:none;text-align:left;width:100%;padding:16px;border-radius:12px}
-.screen strong{display:block;font-size:19px;letter-spacing:-.4px}
-.screen span{display:block;font-size:15px;margin-top:5px;color:#53585a}
-.screen:hover{background:#eee}
-.screen[aria-pressed=true]{background:white;box-shadow:inset 4px 0 #ff6327,0 3px 14px #0000000c}
-.zoom{display:block;position:relative;padding:0;border-radius:12px;background:#15191f;box-shadow:0 16px 35px #18162022;overflow:hidden}
-.zoom img{width:100%;height:auto;display:block}
-.zoom b{position:absolute;bottom:14px;right:14px;color:#17191c;background:white;padding:7px 12px;border-radius:7px;font-size:14px}
-dialog{background:#11151b;color:white;padding:0;border:none;border-radius:12px;max-width:96vw;max-height:96dvh}
-dialog::backdrop{background:#080c13dd}
-dialog img{display:block;width:min(1192px,96vw,122vh);cursor:zoom-in}
-dialog img.full{width:1192px;cursor:zoom-out}
-dialog button{position:sticky;left:0;top:0;background:#252932;padding:9px 16px;width:100%;text-align:right}
-@media(max-width:850px){.showcase{display:block}.screen{padding:10px 12px}.zoom{margin-top:20px}.zoom b{font-size:12px;bottom:6px;right:6px}}
-</style>
-<body id="inizio">
-<svg width="0" height="0" style="position:absolute"><defs>
+<link rel="stylesheet" href="experience.css"><body id="inizio"><svg width="0" height="0" style="position:absolute"><defs>
 <symbol id="mark" viewBox="0 0 40 40"><path fill="#ff6022" d="M1 11 20 1 39 11 20 21Z"/><path fill="currentColor" d="M1 16 20 26 39 16V22L20 32 1 22ZM1 26 20 36 39 26V31L20 41 1 31Z"/></symbol>
 <symbol id="down" viewBox="0 0 24 24"><path d="M12 2V16M6 10l6 6 6-6M3 16v5h18v-5" fill="none" stroke="currentColor" stroke-width="2"/></symbol></defs></svg>
-<header><nav><a class="brand" href="#inizio"><svg viewBox="0 0 40 40"><use href="#mark"/></svg>ForgeStack</a><a href="#anteprima">Anteprima</a><a href="#funzioni">Funzioni</a><a href="#guida">Primi passi</a><a href="#faq">FAQ</a><a class="btn" href="https://github.com/mattiax221/ForgeStack/releases/download/v0.8.0/ForgeStack-0.8.0-Setup.exe" download>Scarica <svg viewBox="0 0 24 24"><use href="#down"/></svg></a></nav></header>
-<main><section class="hero"><div><div class="tag">ForgeStack v0.8.0 &nbsp; / &nbsp; Windows x64</div>
-<h1>Stanco degli<br>errori di <em>XAMPP?</em></h1>
-<p>Volevi scrivere codice. Invece sei ancora lì a litigare con la porta 80. ForgeStack cerca una porta libera e avvia Apache, PHP e MariaDB da un solo pannello.</p>
-<div class="actions"><a class="btn primary" href="https://github.com/mattiax221/ForgeStack/releases/download/v0.8.0/ForgeStack-0.8.0-Setup.exe" download><svg viewBox="0 0 20 20"><path fill="currentColor" d="M0 0h9v9H0zM11 0h9v9h-9zM0 11h9v9H0zm11 0h9v9h-9z"/></svg>Scarica il setup</a><a href="https://github.com/mattiax221/ForgeStack/releases/download/v0.8.0/ForgeStack-0.8.0-win64.zip" download>Versione portable ↓</a></div>
-<small>EXE 12,8 MB · ZIP 204,9 MB · Build di debug non firmata</small><a class="peek" href="#anteprima">Guarda il pannello ↓</a></div>
-<svg class="art" viewBox="0 0 560 520" role="img" aria-label="Tre moduli sovrapposti rappresentano Apache, PHP e MariaDB">
-<defs>
-<linearGradient id="top" x2=".8" y2="1"><stop stop-color="#ffac59"/><stop offset="1" stop-color="#ff5114"/></linearGradient>
-<linearGradient id="side"><stop stop-color="#ff762b"/><stop offset=".49" stop-color="#f95412"/><stop offset=".54" stop-color="#cb3708"/><stop offset="1" stop-color="#ec4709"/></linearGradient>
-<linearGradient id="metal"><stop stop-color="#dcdedc"/><stop offset=".48" stop-color="#fff"/><stop offset=".54" stop-color="#b5b6b5"/><stop offset="1" stop-color="#d1d3d0"/></linearGradient>
-<linearGradient id="base"><stop stop-color="#393b40"/><stop offset=".48" stop-color="#505258"/><stop offset=".54" stop-color="#17181a"/><stop offset="1" stop-color="#303135"/></linearGradient>
-<path id="plate" d="M-166 -10 -18 -88Q0 -97 18 -88L166 -10Q185 0 166 10L18 88Q0 97 -18 88L-166 10Q-185 0 -166 -10Z"/>
-<path id="edge" d="M-175.5 0Q-176 -6 -166 -10L166 -10Q176 -6 175.5 0V34Q176 40 166 45L18 123Q0 132 -18 123L-166 45Q-176 40 -175.5 34Z"/>
-<g id="details" fill="#17181a"><g transform="translate(-152 32) skewY(28)"><rect width="24" height="6" rx="3" fill="#202327"/><rect width="16" height="4" x="2" y="1" rx="2" fill="#b9ff8d"/><circle cx="34" cy="3" r="3"/></g>
-<path transform="translate(95 54) skewY(-28)" stroke="#141519" stroke-width="4" stroke-linecap="round" d="M0 0v13M8 0v13M16 0v13M24 0v13M32 0v13M40 0v13M48 0v13M56 0v13"/></g>
-<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="13"/></filter>
-</defs>
-<g transform="translate(280 148)" stroke="#242526" stroke-width="1.6">
-<use href="#plate" y="215" filter="url(#blur)" opacity=".29"/>
-<use href="#edge" y="180" fill="url(#base)"/><use href="#plate" y="180" fill="#5b5e63"/><use href="#details" y="180"/>
-<use href="#plate" y="158" filter="url(#blur)" opacity=".55"/>
-<use href="#edge" y="90" fill="url(#metal)"/><use href="#plate" y="90" fill="#fafafa"/><use href="#details" y="90"/>
-<use href="#plate" y="70" filter="url(#blur)" opacity=".32"/>
-<use href="#edge" fill="url(#side)"/><use href="#plate" fill="url(#top)"/><use href="#details"/>
-<use href="#plate" transform="scale(.91)" fill="none" stroke="#ffb57e"/>
-<g transform="matrix(1 .53 -1 .53 0 0)" stroke="#222" stroke-width="13" fill="none" stroke-linejoin="round"><path d="M-22 -25 -48 0 -22 25M22 -25 48 0 22 25M9 -37 -9 37"/></g>
-</g>
-<g stroke="#333" fill="none"><path d="M393 109l40 -40h64M137 252l-37 39H42M404 384l39 39h66"/><g fill="#222"><circle cx="393" cy="109" r="4"/><circle cx="137" cy="252" r="4"/><circle cx="404" cy="384" r="4"/></g></g>
-<g font-family="Consolas,monospace" font-size="15" font-weight="bold"><text x="433" y="61">Apache</text><text x="50" y="282">PHP</text><text x="444" y="414">MariaDB</text></g></svg></section>
-<section id="anteprima" class="showcase">
-<div><div class="tag">Dentro ForgeStack</div><h2>Il pannello da vicino.</h2><small>Schermate con dati dimostrativi</small>
-<button class="screen" aria-pressed="true" data-file="panoramica"><strong>Panoramica</strong><span>Segui CPU, memoria e stato dei servizi.</span></button>
-<button class="screen" aria-pressed="false" data-file="comandi"><strong>Azioni rapide</strong><span>Premi Ctrl + K e cerca un comando.</span></button>
-<button class="screen" aria-pressed="false" data-file="file"><strong>File Manager</strong><span>Apri e modifica i file del progetto.</span></button>
-<button class="screen" aria-pressed="false" data-file="diagnostica"><strong>ForgeStack Doctor</strong><span>Individua conflitti e ripara le dipendenze.</span></button>
-<button class="screen" aria-pressed="false" data-file="progetti"><strong>Project Hub</strong><span>Scegli una versione PHP per ciascun progetto.</span></button><button class="screen" aria-pressed="false" data-file="backup"><strong>Backup</strong><span>Programma archivi ZIP e copie SQL.</span></button><button class="screen" aria-pressed="false" data-file="avvio"><strong>Avvio</strong><span>Segui il caricamento fino a quando il pannello è pronto.</span></button>
-<button class="screen" aria-pressed="false" data-file="database"><strong>Database</strong><span>Modifica le celle e consulta le relazioni tra tabelle.</span></button>
-<button class="screen" aria-pressed="false" data-file="pacchetti"><strong>Pacchetti</strong><span>Verifica le versioni installate e scegli cosa aggiornare.</span></button></div>
-<button class="zoom" aria-haspopup="dialog"><img src="panoramica.jpg" width="1192" height="792" alt="Panoramica di ForgeStack"><b>Ingrandisci ↗</b></button>
-<dialog aria-label="Schermata ingrandita"><button>Chiudi ×</button><img alt=""></dialog>
-</section>
-<script>
-const screens=document.querySelectorAll('.screen'),shot=document.querySelector('.zoom img'),box=document.querySelector('dialog'),big=box.querySelector('img');
-screens.forEach(btn=>btn.onclick=()=>{
- screens.forEach(el=>el.setAttribute('aria-pressed',el===btn));
- shot.src=btn.dataset.file+'.jpg';shot.alt=btn.querySelector('strong').textContent+' di ForgeStack';
-});
-shot.parentElement.onclick=()=>{big.className='';big.src=shot.src;big.alt=shot.alt;box.showModal();box.scrollTo(0,0)};
-big.onclick=()=>big.classList.toggle('full');
-box.onclick=e=>{if(e.target!==big)box.close()};
-</script>
+
+<header><nav><a class="brand" href="#inizio"><svg viewBox="0 0 40 40"><use href="#mark"/></svg>ForgeStack</a><div class="links"><a href="#demo">Demo</a><a href="#anteprima">Anteprima</a><a href="#guida">Guida</a><a href="#faq">FAQ</a></div><a class="btn" href="https://github.com/mattiax221/ForgeStack/releases/download/v0.8.0/ForgeStack-0.8.0-Setup.exe" download>Scarica <svg viewBox="0 0 24 24"><use href="#down"/></svg></a><button id="menu" aria-label="Menu" aria-expanded="false">☰</button></nav></header>
+<main><div class="intro"><section class="hero"><div class="copy">
+<div class="release"><i></i>ForgeStack 0.8.0 <span>/</span> Windows x64</div>
+<h1>Il tuo stack.<br><em>In locale.</em></h1>
+<p>Stanco di litigare con XAMPP? Avvia i servizi, gestisci i database e scrivi codice da un unico pannello per Windows.</p>
+<div class="actions"><a class="btn primary" download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.8.0/ForgeStack-0.8.0-Setup.exe"><svg viewBox="0 0 20 20"><path fill="currentColor" d="M0 0h9v9H0zM11 0h9v9h-9zM0 11h9v9H0zm11 0h9v9h-9z"/></svg>Scarica gratis</a>
+<a class="btn outline" href="#demo"><svg viewBox="0 0 20 20"><path d="M5 3 16 10 5 17Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Prova la demo</a></div>
+<div class="downloads">Setup · 12,8 MB <span></span><a download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.8.0/ForgeStack-0.8.0-win64.zip">Portable ZIP · 204,9 MB ↗</a></div>
+<small>Build di debug senza firma digitale</small></div>
+<div class="visual"><div class="blueprint"></div><div id="stack" class="stage" aria-label="Logo 3D a tre livelli" title="Trascina per ruotare o seleziona un livello">
+<img class="poster" src="stack.webp" alt="Tre moduli sovrapposti, con una piastra arancione in alto">
+<button class="chip apache">Apache</button><button class="chip php">PHP</button><button class="chip maria">MariaDB</button></div>
+<div class="hint"><button id="explode" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 7 12 2 22 7 12 12 2 7M2 12l10 5 10-5M2 17l10 5 10-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Separa i livelli</span></button><button id="motion" aria-label="Pausa animazioni" title="Pausa animazioni">Ⅱ</button></div>
+<div id="layerInfo" role="status"></div>
+</div></section>
+<div class="rail"><a href="#demo"><span>↓</span> Scorri per esplorare</a><div>Apache <b>+</b> PHP <b>+</b> MariaDB <b>+</b> Nginx <b>+</b> Redis <b>+</b> MySQL</div></div></div>
+<section id="demo" class="reveal"><div class="tag">01 / Demo interattiva</div><h2>Prova ForgeStack<span>.</span></h2>
+<p>Avvia Apache, crea un progetto o modifica una tabella. Usi la stessa interfaccia dell’app, con dati di esempio che si azzerano quando ricarichi la pagina. Terminale e query SQL supportano solo comandi dimostrativi.</p>
+<div class="modes" role="group" aria-label="Vista della demo"><button aria-pressed="true">Pannello ForgeStack</button><button aria-pressed="false">Server room 3D</button></div>
+<div class="playbox"><div class="demobar"><span><i></i>Simulazione locale</span><div><button id="restartDemo">↻ Ripristina</button><button id="expandDemo" aria-pressed="false">⛶ Espandi</button></div></div>
+<iframe id="play" title="Pannello interattivo di ForgeStack" referrerpolicy="no-referrer"></iframe></div>
+<div class="room" hidden><div id="rack" class="stage" title="Seleziona un server o trascina per ruotare"><img class="poster" src="rack-100.webp" alt="Tre armadi server della demo"></div>
+<div class="panel"><div class="status"><i></i><strong id="summary" aria-live="polite"></strong><button id="reset" title="Ripristina demo">↻ Reset</button></div>
+<div id="switches"></div><button id="all" class="btn primary">Avvia tutto</button><output id="event" aria-live="polite"></output></div></div></section>
+<section id="anteprima" class="reveal"><div class="tag">02 / Anteprima</div><h2>Dentro ForgeStack<span>.</span></h2>
+<div class="showcase"><div class="tabs"><button class="screen" aria-pressed="true" data-file="panoramica"><strong>Panoramica</strong><span>Segui CPU, memoria e stato dei servizi.</span></button><button class="screen" aria-pressed="false" data-file="comandi"><strong>Azioni rapide</strong><span>Premi Ctrl + K e cerca un comando.</span></button><button class="screen" aria-pressed="false" data-file="file"><strong>File Manager</strong><span>Apri e modifica i file del progetto.</span></button><button class="screen" aria-pressed="false" data-file="database"><strong>Database</strong><span>Modifica le celle e consulta le relazioni tra tabelle.</span></button><button class="screen" aria-pressed="false" data-file="progetti"><strong>Project Hub</strong><span>Scegli una versione PHP per ciascun progetto.</span></button><button class="screen" aria-pressed="false" data-file="diagnostica"><strong>ForgeStack Doctor</strong><span>Individua conflitti e ripara le dipendenze.</span></button><button class="screen" aria-pressed="false" data-file="backup"><strong>Backup</strong><span>Programma archivi ZIP e copie SQL.</span></button><button class="screen" aria-pressed="false" data-file="pacchetti"><strong>Pacchetti</strong><span>Verifica le versioni installate e scegli cosa aggiornare.</span></button><button class="screen" aria-pressed="false" data-file="avvio"><strong>Avvio</strong><span>Segui il caricamento fino a quando il pannello è pronto.</span></button></div><div class="perspective">
+<button class="zoom" aria-haspopup="dialog"><img src="panoramica.jpg" width="1192" height="792" alt="Panoramica di ForgeStack"><b>Ingrandisci ↗</b></button></div></div>
+<small>Schermate della versione 0.8.0 con dati dimostrativi</small>
+<dialog aria-label="Schermata ingrandita"><button>Chiudi ×</button><img alt=""></dialog></section>
 <section id="funzioni"><h2>Meno tempo nei log. Più tempo nel codice.</h2><div class="grid">
 <article><span class="num">01 / Servizi</span><h3>Avvio su misura</h3><p>Scegli quali servizi avviare insieme al pannello. Se una porta è occupata, ForgeStack ne cerca una libera.</p></article>
 <article><span class="num">02 / Progetti</span><h3>Sei modelli</h3><p>Crea progetti PHP, Laravel, WordPress, React o Node, oppure importa da XAMPP. Usa domini .localhost e certificati autofirmati per provare HTTPS.</p></article>
@@ -99,5 +53,5 @@ box.onclick=e=>{if(e.target!==big)box.close()};
 <details><summary>Come funzionano gli aggiornamenti?</summary><p>Se usi una versione precedente alla 0.4.0, scarica la 0.8.0 una volta. Dalla 0.4.0 il pannello controlla GitHub Pages all’apertura e ogni sei ore. In Impostazioni puoi disattivare il controllo o scegliere l’installazione automatica all’uscita dal menu dell’icona. La X nasconde solo il pannello.</p><p>Il programma verifica la firma del manifesto e il digest del nuovo eseguibile. Scarica solo il pannello e conserva la versione precedente. Questa verifica è separata dalla firma Windows del setup.</p></details>
 <details><summary>Come verifico il download?</summary><p>Apri PowerShell nella cartella del download ed esegui il comando relativo al file scaricato. Confronta il risultato SHA-256 con quello sotto il comando.</p><p><strong>Setup</strong><br><code>Get-FileHash .\ForgeStack-0.8.0-Setup.exe</code><br><code>e2f59143caff5edd8338bb403ca7fc5956956bf69f29aa8e398192af475bcb65</code></p><p><strong>Portable</strong><br><code>Get-FileHash .\ForgeStack-0.8.0-win64.zip</code><br><code>a6b9fbcd051d46614f20362d056788f44165e90857887020efa77ebc72dd66a4</code></p></details>
 </section></main>
-<footer><a href="#inizio" class="brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg>ForgeStack</a><a href="#inizio">Torna su ↑</a></footer></body></html>
+<footer><a href="#inizio" class="brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg>ForgeStack</a><a href="#inizio">Torna su ↑</a></footer><script defer src="experience.js"></script></body></html>
 
