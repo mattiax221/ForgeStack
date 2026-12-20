@@ -1,20 +1,19 @@
 <!doctype html>
 <html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="logo.png"><title>ForgeStack — Ambiente di sviluppo locale per Windows</title>
-<meta name="description" content="Gestisci Apache, PHP, MariaDB e i tuoi progetti da un solo pannello. Scarica ForgeStack portable per Windows x64 con sette pacchetti offline.">
+<link rel="icon" href="logo.png"><title>ForgeStack — Sviluppo locale per Windows, Linux e macOS</title>
+<meta name="description" content="Scarica ForgeStack 0.9.0 per Windows x64, Linux AMD64 e Mac Apple Silicon. Gestisci i servizi locali e prova la demo interattiva del pannello Windows.">
 <link rel="stylesheet" href="experience.css"><body id="inizio"><svg width="0" height="0" style="position:absolute"><defs>
 <symbol id="mark" viewBox="0 0 40 40"><path fill="#ff6022" d="M1 11 20 1 39 11 20 21Z"/><path fill="currentColor" d="M1 16 20 26 39 16V22L20 32 1 22ZM1 26 20 36 39 26V31L20 41 1 31Z"/></symbol>
 <symbol id="down" viewBox="0 0 24 24"><path d="M12 2V16M6 10l6 6 6-6M3 16v5h18v-5" fill="none" stroke="currentColor" stroke-width="2"/></symbol></defs></svg>
 
-<header><nav><a class="brand" href="#inizio"><svg viewBox="0 0 40 40"><use href="#mark"/></svg>ForgeStack</a><div class="links"><a href="#demo">Demo</a><a href="#anteprima">Anteprima</a><a href="#guida">Guida</a><a href="#faq">FAQ</a></div><a class="btn" href="https://github.com/mattiax221/ForgeStack/releases/download/v0.8.0/ForgeStack-0.8.0-Setup.exe" download>Scarica <svg viewBox="0 0 24 24"><use href="#down"/></svg></a><button id="menu" aria-label="Menu" aria-expanded="false">☰</button></nav></header>
+<header><nav><a class="brand" href="#inizio"><svg viewBox="0 0 40 40"><use href="#mark"/></svg>ForgeStack</a><div class="links"><a href="#demo">Demo</a><a href="#anteprima">Anteprima</a><a href="#guida">Guida</a><a href="#faq">FAQ</a></div><a class="btn" href="#download">Scarica <svg viewBox="0 0 24 24"><use href="#down"/></svg></a><button id="menu" aria-label="Menu" aria-expanded="false">☰</button></nav></header>
 <main><div class="intro"><section class="hero"><div class="copy">
-<div class="release"><i></i>ForgeStack 0.8.0 <span>/</span> Windows x64</div>
+<div class="release"><i></i>ForgeStack 0.9.0 <span>/</span> Windows · Linux · macOS</div>
 <h1>Il tuo stack.<br><em>In locale.</em></h1>
-<p>Stanco di litigare con XAMPP? Avvia i servizi, gestisci i database e scrivi codice da un unico pannello per Windows.</p>
-<div class="actions"><a class="btn primary" download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.8.0/ForgeStack-0.8.0-Setup.exe"><svg viewBox="0 0 20 20"><path fill="currentColor" d="M0 0h9v9H0zM11 0h9v9h-9zM0 11h9v9H0zm11 0h9v9h-9z"/></svg>Scarica gratis</a>
+<p>Stanco di litigare con XAMPP? Avvia Apache, PHP e i tuoi database da un unico pannello su Windows, Linux e macOS.</p>
+<div class="actions"><a class="btn primary" href="#download"><svg viewBox="0 0 24 24"><use href="#down"/></svg>Scarica gratis</a>
 <a class="btn outline" href="#demo"><svg viewBox="0 0 20 20"><path d="M5 3 16 10 5 17Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Prova la demo</a></div>
-<div class="downloads">Setup · 12,8 MB <span></span><a download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.8.0/ForgeStack-0.8.0-win64.zip">Portable ZIP · 204,9 MB ↗</a></div>
-<small>Build di debug senza firma digitale</small></div>
+<div class="downloads"><a href="https://github.com/mattiax221/ForgeStack/releases/download/v0.9.0/ForgeStack-0.9.0-Setup.exe">Setup Windows</a><span></span><a href="https://github.com/mattiax221/ForgeStack/releases/download/v0.9.0/ForgeStack-0.9.0-linux-amd64.deb">Linux .deb</a><span></span><a href="https://github.com/mattiax221/ForgeStack/releases/download/v0.9.0/ForgeStack-0.9.0-macos-arm64.zip">Mac .zip</a></div><small>Windows x64 · Linux AMD64 · Mac Apple Silicon</small></div>
 <div class="visual"><div class="blueprint"></div><div id="stack" class="stage" aria-label="Logo 3D a tre livelli" title="Trascina per ruotare o seleziona un livello">
 <img class="poster" src="stack.webp" alt="Tre moduli sovrapposti, con una piastra arancione in alto">
 <button class="chip apache">Apache</button><button class="chip php">PHP</button><button class="chip maria">MariaDB</button></div>
@@ -22,8 +21,19 @@
 <div id="layerInfo" role="status"></div>
 </div></section>
 <div class="rail"><a href="#demo"><span>↓</span> Scorri per esplorare</a><div>Apache <b>+</b> PHP <b>+</b> MariaDB <b>+</b> Nginx <b>+</b> Redis <b>+</b> MySQL</div></div></div>
+<section id="download" aria-labelledby="download-title">
+<div class="tag">ForgeStack / 0.9.0</div><h2 id="download-title">Scegli il tuo sistema<span>.</span></h2>
+<div class="platforms">
+<article><div class="arch">x64 · EXE / ZIP</div><h3>Windows</h3><p>Pannello completo con terminale, progetti, database e backup. Il setup scarica i moduli scelti. La portable include sette pacchetti.</p>
+<a class="btn primary" download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.9.0/ForgeStack-0.9.0-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg>Setup · 12,0 MB</a><a class="btn outline" download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.9.0/ForgeStack-0.9.0-win64.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg>Portable · 197,2 MB</a></article>
+<article><div class="arch">AMD64 · DEB</div><h3>Linux</h3><p>Per Ubuntu 24.04 x64. Installa il pacchetto DEB e avvia Docker con Compose v2 prima di aprire ForgeStack.</p><a class="btn primary" download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.9.0/ForgeStack-0.9.0-linux-amd64.deb"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg>Linux · 3,3 MB</a></article>
+<article><div class="arch">APPLE SILICON · ZIP</div><h3>macOS</h3><p>Per Mac con chip Apple. Estrai lo ZIP, sposta ForgeStack in Applicazioni e avvia Docker Desktop. App non notarizzata.</p><a class="btn primary" download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.9.0/ForgeStack-0.9.0-macos-arm64.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg>macOS · 2,8 MB</a></article>
+</div>
+<div class="dl-notes"><p><strong>Linux e macOS</strong> · Il pannello gestisce sette servizi Docker e apre htdocs. Terminale, editor, gestione database e backup integrati restano disponibili solo su Windows.</p>
+<p><strong>Aggiorni dalla 0.8.0?</strong> Su Windows serve un passaggio manuale alla nuova chiave di aggiornamento. <a href="#upgrade">Leggi la procedura ↓</a></p></div>
+</section>
 <section id="demo" class="reveal"><div class="tag">01 / Demo interattiva</div><h2>Prova ForgeStack<span>.</span></h2>
-<p>Avvia Apache, crea un progetto o modifica una tabella. Usi la stessa interfaccia dell’app, con dati di esempio che si azzerano quando ricarichi la pagina. Terminale e query SQL supportano solo comandi dimostrativi.</p>
+<p>Avvia Apache, crea un progetto o modifica una tabella. Esplora il pannello Windows 0.8.0, con dati di esempio che si azzerano quando ricarichi la pagina. Terminale e query SQL supportano solo comandi dimostrativi.</p>
 <div class="modes" role="group" aria-label="Vista della demo"><button aria-pressed="true">Pannello ForgeStack</button><button aria-pressed="false">Server room 3D</button></div>
 <div class="playbox"><div class="demobar"><span><i></i>Simulazione locale</span><div><button id="restartDemo">↻ Ripristina</button><button id="expandDemo" aria-pressed="false">⛶ Espandi</button></div></div>
 <iframe id="play" title="Pannello interattivo di ForgeStack" referrerpolicy="no-referrer"></iframe></div>
@@ -35,23 +45,25 @@
 <button class="zoom" aria-haspopup="dialog"><img src="panoramica.jpg" width="1192" height="792" alt="Panoramica di ForgeStack"><b>Ingrandisci ↗</b></button></div></div>
 <small>Schermate della versione 0.8.0 con dati dimostrativi</small>
 <dialog aria-label="Schermata ingrandita"><button>Chiudi ×</button><img alt=""></dialog></section>
-<section id="funzioni"><h2>Meno tempo nei log. Più tempo nel codice.</h2><div class="grid">
+<section id="funzioni"><div class="tag">Funzioni Windows</div><h2>Meno tempo nei log. Più tempo nel codice.</h2><div class="grid">
 <article><span class="num">01 / Servizi</span><h3>Avvio su misura</h3><p>Scegli quali servizi avviare insieme al pannello. Se una porta è occupata, ForgeStack ne cerca una libera.</p></article>
 <article><span class="num">02 / Progetti</span><h3>Sei modelli</h3><p>Crea progetti PHP, Laravel, WordPress, React o Node, oppure importa da XAMPP. Usa domini .localhost e certificati autofirmati per provare HTTPS.</p></article>
 <article><span class="num">03 / Database</span><h3>Tre motori, un pannello</h3><p>Esplora MariaDB, MySQL e PostgreSQL. Modifica le celle, consulta le relazioni ed esporta i dati in CSV, JSON o SQL.</p></article>
 </div></section>
-<section id="guida"><h2>Primi passi</h2><div class="grid">
+<section id="guida"><h2>Primi passi su Windows</h2><div class="grid">
 <div><span class="num">01 / Installa</span><p>Esegui il setup online e scegli i moduli. Se vuoi aprire il pannello al login, seleziona <strong>Apri ForgeStack all’accesso a Windows</strong>. Con la portable, estrai lo ZIP nella cartella definitiva e apri ForgeStack.exe.</p></div>
 <div><span class="num">02 / Configura</span><p>In Panoramica seleziona <strong>Installa moduli inclusi</strong> e attendi la verifica dei pacchetti.</p></div>
 <div><span class="num">03 / Avvia</span><p>Premi <strong>Avvia stack</strong>, poi <strong>localhost</strong> per aprire il sito. Il pulsante <strong>htdocs</strong> apre la cartella dei file pubblici.</p></div>
 </div></section>
 <section id="faq"><h2>Domande frequenti</h2>
-<details><summary>Cosa cambia nella 0.8.0?</summary><p>Premi Ctrl + K per avviare servizi, aprire un progetto o eseguire un backup. Nel File Manager puoi modificare file UTF-8 fino a 1 MB, visualizzare immagini e salvare con Ctrl + S.</p><p>Il Database Manager richiede PHP e il motore scelto. Ora supporta anche MySQL e PostgreSQL (schema public), disponibili da Pacchetti. Puoi modificare celle nelle tabelle con chiave primaria, vedere le relazioni e scaricare i dati della tabella in CSV, JSON o SQL. Il file SQL contiene solo le istruzioni INSERT.</p></details><details><summary>Quali sono i requisiti?</summary><p>Windows x64 con WebView2, Windows PowerShell, tar.exe, curl.exe e i runtime Microsoft Visual C++ x64 compatibili. Il setup e la build di debug 0.8.0 non sono firmati digitalmente.</p></details>
+<details><summary>Cosa cambia nella 0.9.0?</summary><p>Arrivano le versioni per Linux e macOS. Su Windows ForgeStack attende la risposta HTTP prima di confermare l’avvio dei servizi web e consente di creare una copia completa dalla sezione Backup a servizi fermi.</p></details>
+<details><summary>Quali sono i requisiti?</summary><p>Windows x64 richiede WebView2, Windows PowerShell, tar.exe, curl.exe e i runtime Visual C++ x64 compatibili. Il software non è firmato con Authenticode. Linux e macOS richiedono un motore Docker locale e Compose v2. Il pacchetto Mac è per Apple Silicon, non per Intel. La build non è notarizzata e macOS potrebbe impedirne l’apertura.</p></details>
+<details><summary>Come parto con Linux o macOS?</summary><p>Avvia Docker e apri il pannello. Seleziona Avvia accanto al servizio desiderato. Al primo avvio viene scaricata l’immagine. Inserisci i file in htdocs e apri http://127.0.0.1:8000 per PHP. Apache sulla porta 8080 e Nginx sulla 8081 servono file statici. I database usano volumi Docker persistenti.</p></details>
 <details><summary>Servono XAMPP o una connessione Internet?</summary><p>XAMPP non serve. Il setup scarica solo i moduli scelti. La portable contiene Apache, PHP, MariaDB, phpMyAdmin, Nginx, Redis e Composer. Per scaricare eventuali prerequisiti mancanti, aggiornamenti o dipendenze dei progetti può servire Internet.</p></details>
 <details><summary>Dove vengono salvati i dati?</summary><p>Con il setup, i dati restano in <code>%LOCALAPPDATA%\ForgeStackData</code> anche dopo la disinstallazione. La versione portable crea la cartella Stack accanto al programma. Contiene anche password e database. Tienila privata e usa solo progetti affidabili. Chi ha accesso al PC può amministrare i database locali tramite phpMyAdmin.</p></details>
 <details><summary>Come scelgo i servizi da avviare?</summary><p>In Impostazioni seleziona i servizi e attiva il loro avvio con il pannello. Se vuoi, abilita anche l’apertura di ForgeStack all’accesso a Windows. Salva le preferenze. Nginx avvia anche PHP.</p></details>
-<details><summary>Come funzionano gli aggiornamenti?</summary><p>Se usi una versione precedente alla 0.4.0, scarica la 0.8.0 una volta. Dalla 0.4.0 il pannello controlla GitHub Pages all’apertura e ogni sei ore. In Impostazioni puoi disattivare il controllo o scegliere l’installazione automatica all’uscita dal menu dell’icona. La X nasconde solo il pannello.</p><p>Il programma verifica la firma del manifesto e il digest del nuovo eseguibile. Scarica solo il pannello e conserva la versione precedente. Questa verifica è separata dalla firma Windows del setup.</p></details>
-<details><summary>Come verifico il download?</summary><p>Apri PowerShell nella cartella del download ed esegui il comando relativo al file scaricato. Confronta il risultato SHA-256 con quello sotto il comando.</p><p><strong>Setup</strong><br><code>Get-FileHash .\ForgeStack-0.8.0-Setup.exe</code><br><code>e2f59143caff5edd8338bb403ca7fc5956956bf69f29aa8e398192af475bcb65</code></p><p><strong>Portable</strong><br><code>Get-FileHash .\ForgeStack-0.8.0-win64.zip</code><br><code>a6b9fbcd051d46614f20362d056788f44165e90857887020efa77ebc72dd66a4</code></p></details>
+<details id="upgrade" open><summary>Come aggiorno ForgeStack?</summary><p><strong>Windows fino alla 0.8.0</strong> · Ferma i servizi, esci dall’icona vicino all’orologio e fai una copia dei dati. Se usi il setup, salva %LOCALAPPDATA%\ForgeStackData e installa la 0.9.0 nello stesso percorso. Se usi la portable, salva la cartella Stack, estrai lo ZIP altrove e copia ForgeStack.exe e WebView2Loader.dll nella cartella originale. Conserva portable.flag.</p><p><strong>Dalla 0.9.0 su Windows</strong> · Il pannello verifica gli aggiornamenti con la nuova chiave. Scegli in Impostazioni se installarli automaticamente all’uscita. Su Linux e macOS scarica i nuovi pacchetti da questa pagina.</p></details>
+<details class="hashes"><summary>Come verifico il download?</summary><p>Confronta l’impronta SHA-256 del file con il valore corrispondente. Usa Get-FileHash su Windows, sha256sum su Linux o shasum -a 256 su macOS.</p><p><strong>ForgeStack-0.9.0-Setup.exe</strong><br><code>2689f7db65a860e6641b745a85738c04d5aa1206774016ca203831046b1eaf0e</code></p><p><strong>ForgeStack-0.9.0-win64.zip</strong><br><code>80bd228c8fdd9a6ef1a02dda96aaad364eaa902a2f8e631d7abffd993265a817</code></p><p><strong>ForgeStack-0.9.0-linux-amd64.deb</strong><br><code>b845caba705bae3fd1a521b7b1ea5f5baa6884c81a8d7c4bee98004502dce7e1</code></p><p><strong>ForgeStack-0.9.0-macos-arm64.zip</strong><br><code>51ed5977df0bb41cc81d1c5e36967b7d5069cb59034f5fcf47df6f13f02ab09c</code></p></details>
 </section></main>
 <footer><a href="#inizio" class="brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg>ForgeStack</a><a href="#inizio">Torna su ↑</a></footer><script defer src="experience.js"></script></body></html>
 
