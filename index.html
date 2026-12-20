@@ -2,7 +2,51 @@
 <html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="logo.png"><title>ForgeStack — Sviluppo locale per Windows, Linux e macOS</title>
 <meta name="description" content="Scarica ForgeStack 0.9.0 per Windows x64, Linux AMD64 e Mac Apple Silicon. Gestisci i servizi locali e prova la demo interattiva del pannello Windows.">
-<link rel="stylesheet" href="experience.css"><body id="inizio"><svg width="0" height="0" style="position:absolute"><defs>
+<link rel="stylesheet" href="experience.css?v=091"><style>
+#download{padding-block:70px;scroll-margin-top:12px}
+.platforms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.platforms article{display:flex;flex-direction:column;align-items:stretch;padding:clamp(20px,2.1vw,32px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#1c1d22,#121316)}
+.platforms article:first-child{background:radial-gradient(ellipse at 0 0,#452619,transparent 71%),#151517;border-color:#ff783650}
+.platforms .arch{font:var(--mono);letter-spacing:.07em;color:#ff995f}
+.platforms h3{margin:12px 0;font-size:30px;letter-spacing:-.05em}
+.platforms p,.dl-notes p{color:#c6c6ce;font-size:15px;line-height:1.6}
+.platforms p{margin:0 0 22px;flex:1}
+.platforms .btn{width:100%;height:48px;padding-inline:8px;font-size:14px}
+.platforms .btn+.btn{margin-top:10px}
+.platforms .btn svg{width:17px;height:17px}
+.dl-notes{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;margin-top:24px}
+.dl-notes p{font-size:14px}.dl-notes strong{color:#fff}.dl-notes a{color:#ff995f;text-decoration:underline;text-underline-offset:3px}
+.hashes code,.hashes strong,#upgrade p{overflow-wrap:anywhere}
+.release,.downloads{flex-wrap:wrap}
+@media(max-width:900px){.platforms,.dl-notes{grid-template-columns:1fr;gap:14px}.platforms h3{font-size:26px}.platforms p{margin-bottom:18px}#download{padding-block:48px}}
+@media(max-width:480px){.downloads{gap:7px}.downloads a{font-size:11px}}
+
+#download .platforms article{position:relative;overflow:hidden;background:linear-gradient(160deg,#211f1e,#141416 52%);border:1px solid #ffffff20;box-shadow:inset 0 1px #ffffff0a,0 16px 36px #0003;text-align:center;padding:0 22px 22px;transition:border-color .3s}
+#download article:is(:hover,:focus-within){border-color:#ff803caa}
+.dock{height:184px;display:grid;place-items:center;position:relative;background:radial-gradient(ellipse at 50% 56%,#ff631536,transparent 65%)}
+.dock:before{content:"";position:absolute;inset:0 -22px;background:repeating-linear-gradient(30deg,#ffb5881c 0 1px,transparent 1px 26px),repeating-linear-gradient(-30deg,#ffb5881c 0 1px,transparent 1px 26px);mask-image:radial-gradient(ellipse,black,transparent 76%)}
+.osPlate{position:relative;width:112px;height:112px;transform-style:preserve-3d;transform:rotateX(53deg) rotateZ(-36deg);transition:transform .55s}
+.osPlate div{display:grid;place-items:center;position:absolute;inset:0;border-radius:22%;border:2px solid #ffffff42;background:linear-gradient(135deg,#49484c,#171719 80%);box-shadow:-1px 1px #444,-2px 2px #383838,-3px 3px #222,-4px 4px #111,-7px 8px 13px #0009;transition:transform .5s}
+.osPlate div:first-child{transform:translateZ(-26px)}
+.osPlate div:nth-child(2){background:#ff722b;border-color:#ffc189;box-shadow:-3px 4px #ff5000,0 0 24px #f85400}
+.osPlate div:last-child{transform:translateZ(26px);border-color:#ffbf9377}
+#download .osPlate svg{height:60px;width:60px;transform:rotate(36deg) scaleY(1.22);filter:drop-shadow(0 3px 1px #0008)}
+#download .arch{font:600 11px/1.5 monospace;letter-spacing:.13em}
+#download .platforms h3{margin:5px 0 10px}
+#download .platforms p{font-size:14px}
+#download .btn.outline{height:36px;border:0;background:transparent;color:#ddd}
+#download .btn.outline:hover{color:#ff985e}
+#download .dl-notes{padding:20px 24px;background:#ffffff04;border:1px solid #ffffff15;border-radius:16px;align-items:center}
+#download .dl-notes p{margin:0}
+@media(min-width:901px){#download article:not(:first-child) .btn{margin-bottom:46px}}
+@media(max-width:900px){.dock{height:150px}.osPlate{scale:.82}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+#download article:is(:hover,:focus-within) .osPlate{transform:rotateX(42deg) rotateZ(-25deg)}
+#download article:is(:hover,:focus-within) .osPlate div:last-child{transform:translateZ(39px)}
+#download article:is(:hover,:focus-within) .osPlate div:first-child{transform:translateZ(-36px)}
+}
+
+</style><body id="inizio"><svg width="0" height="0" style="position:absolute"><defs>
 <symbol id="mark" viewBox="0 0 40 40"><path fill="#ff6022" d="M1 11 20 1 39 11 20 21Z"/><path fill="currentColor" d="M1 16 20 26 39 16V22L20 32 1 22ZM1 26 20 36 39 26V31L20 41 1 31Z"/></symbol>
 <symbol id="down" viewBox="0 0 24 24"><path d="M12 2V16M6 10l6 6 6-6M3 16v5h18v-5" fill="none" stroke="currentColor" stroke-width="2"/></symbol></defs></svg>
 
@@ -24,10 +68,10 @@
 <section id="download" aria-labelledby="download-title">
 <div class="tag">ForgeStack / 0.9.0</div><h2 id="download-title">Scegli il tuo sistema<span>.</span></h2>
 <div class="platforms">
-<article><div class="arch">x64 · EXE / ZIP</div><h3>Windows</h3><p>Pannello completo con terminale, progetti, database e backup. Il setup scarica i moduli scelti. La portable include sette pacchetti.</p>
+<article><div class="dock" aria-hidden="true"><div class="osPlate"><div></div><div></div><div><svg viewBox="0 0 64 64" fill="white"><path d="M5 5h25v25H5zm29 0h25v25H34zM5 34h25v25H5zm29 0h25v25H34z"/></svg></div></div></div><div class="arch">x64 · EXE / ZIP</div><h3>Windows</h3><p>Scegli i moduli con il setup oppure scarica tutti e sette i pacchetti nella versione portatile.</p>
 <a class="btn primary" download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.9.0/ForgeStack-0.9.0-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg>Setup · 12,0 MB</a><a class="btn outline" download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.9.0/ForgeStack-0.9.0-win64.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg>Portable · 197,2 MB</a></article>
-<article><div class="arch">AMD64 · DEB</div><h3>Linux</h3><p>Per Ubuntu 24.04 x64. Installa il pacchetto DEB e avvia Docker con Compose v2 prima di aprire ForgeStack.</p><a class="btn primary" download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.9.0/ForgeStack-0.9.0-linux-amd64.deb"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg>Linux · 3,3 MB</a></article>
-<article><div class="arch">APPLE SILICON · ZIP</div><h3>macOS</h3><p>Per Mac con chip Apple. Estrai lo ZIP, sposta ForgeStack in Applicazioni e avvia Docker Desktop. App non notarizzata.</p><a class="btn primary" download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.9.0/ForgeStack-0.9.0-macos-arm64.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg>macOS · 2,8 MB</a></article>
+<article><div class="dock" aria-hidden="true"><div class="osPlate"><div></div><div></div><div><svg viewBox="0 0 64 64" fill="white"><path d="M32 3C18 3 22 19 18 26S5 44 14 51c9 7 28 7 36 0 9-7 0-19-4-25S46 3 32 3Z"/><g fill="#202025"><ellipse cx="32" cy="39" rx="13" ry="15"/><ellipse cx="26" cy="19" rx="5" ry="7"/><ellipse cx="38" cy="19" rx="5" ry="7"/></g><g fill="white"><circle cx="27" cy="20" r="2"/><circle cx="37" cy="20" r="2"/></g><path fill="#ff812d" d="M24 24Q32 17 40 24L32 30ZM5 55l8-10 14 11-2 5zm54 0-8-10-14 11 2 5z"/></svg></div></div></div><div class="arch">AMD64 · DEB</div><h3>Linux</h3><p>Per Ubuntu 24.04 x64. Installa il pacchetto DEB e avvia Docker con Compose v2.</p><a class="btn primary" download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.9.0/ForgeStack-0.9.0-linux-amd64.deb"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg>Scarica DEB · 3,3 MB</a></article>
+<article><div class="dock" aria-hidden="true"><div class="osPlate"><div></div><div></div><div><svg viewBox="0 0 64 64" fill="white"><path d="M48 33c0-6 4-10 8-12-3-5-8-7-13-7-4 0-8 3-11 3s-7-3-11-3C12 14 6 22 6 32c0 12 10 29 17 29 4 0 6-3 10-3s6 3 10 3c6 0 12-10 15-17-5-2-10-5-10-11ZM32 14C31 7 38 1 45 0c0 7-6 14-13 14Z"/></svg></div></div></div><div class="arch">APPLE SILICON · ZIP</div><h3>macOS</h3><p>Estrai lo ZIP, sposta ForgeStack in Applicazioni e avvia Docker Desktop. App non notarizzata.</p><a class="btn primary" download href="https://github.com/mattiax221/ForgeStack/releases/download/v0.9.0/ForgeStack-0.9.0-macos-arm64.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg>Scarica ZIP · 2,8 MB</a></article>
 </div>
 <div class="dl-notes"><p><strong>Linux e macOS</strong> · Il pannello gestisce sette servizi Docker e apre htdocs. Terminale, editor, gestione database e backup integrati restano disponibili solo su Windows.</p>
 <p><strong>Aggiorni dalla 0.8.0?</strong> Su Windows serve un passaggio manuale alla nuova chiave di aggiornamento. <a href="#upgrade">Leggi la procedura ↓</a></p></div>
